@@ -511,9 +511,9 @@ C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\stat
 C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\scopedcss\bundle\UniqChat.styles.css
 C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\scopedcss\projectbundle\UniqChat.bundle.scp.css
-C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\UniqChat.csproj.CopyComplete
 C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\UniqChat.dll
 C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\refint\UniqChat.dll
 C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\UniqChat.pdb
 C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\UniqChat.genruntimeconfig.cache
 C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\ref\UniqChat.dll
+C:\Users\admin\Documents\GitHub\UniqChat\UniqChat\UniqChat\obj\Debug\net7.0\UniqChat.csproj.Up2Date
